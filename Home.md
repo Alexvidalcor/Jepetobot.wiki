@@ -1,5 +1,3 @@
-[[images/Jepeto-logo-tagline-640.png]]
-
 1. <a href="#what">What Is Jepeto?</a>
 1. <a href="#purpose">What Is jepeto For?</a>
 1. <a href="#problem">What Problem Does Jepeto Solve?</a>
