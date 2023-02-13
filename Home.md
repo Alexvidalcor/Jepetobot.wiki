@@ -16,7 +16,7 @@
 
 Jepeto is a telegram bot that, using the OpenAi API, offers advanced artificial intelligence capabilities.
 
-#### History of Jepeto
+## History of Jepeto
 
 Jepeto's story derives from an experiment carried out with AWS cloudformation that later led to a more ambitious project with artificial intelligence.
 
