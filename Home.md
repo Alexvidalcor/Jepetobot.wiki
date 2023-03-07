@@ -1,5 +1,6 @@
-<img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-logo2.jpg" width="500" />
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-logo2.jpg" width="500" />
+</p>
 
 ---
 
