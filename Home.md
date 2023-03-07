@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/Dev/src/images/JepetoBot-Readme1.png" width="800" />
+<img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/JepetoBot-Logo1.png" width="800" />
 
 
 ---
