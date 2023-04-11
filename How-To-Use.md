@@ -9,7 +9,7 @@
 1. <a href="#Operation">Operation</a>
 1. <a href="#Delete resources">Delete resources</a>
 
-
+---
 
 <a name="Requisites" />
 
@@ -64,7 +64,7 @@ As the entire infrastructure is automated in the cloud, <ins>it is not necessary
 | :zap:        All use of cloud and OpenAi api generate costs, use it at your own risk!   |
 |-----------------------------------------|
 
-
+---
 
 <a name="Github section" />
 
@@ -157,7 +157,7 @@ As the last step in the Github setup, you should copy the name of the s3 bucket 
 
 With the s3 bucket name correctly set, Jepetobot can be deployed on the infrastructure that is already set up in the cloud and you can continue to the next AWS section.
 
-
+---
 
 <a name="AWS section" />
 
@@ -180,7 +180,7 @@ Next, you must insert the tokens as shown in the following image and click on "s
  | :zap:        The "idUsersAllowed" section can be created as in the image at the moment, as a test.  |
 |-----------------------------------------|
 
-
+---
 
 <a name="Deploy app" />
 
@@ -204,7 +204,7 @@ From that moment, Jepetobot will be deployed successfully:
 
 |-----------------------------------------|
 
-
+---
 
 <a name="Post deploy" />
 
@@ -232,7 +232,7 @@ Each log stream saves a series of records that monitor the application. This exa
 
 <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image27.png"/>
 
-
+---
 
 <a name="Operation" />
 
@@ -242,7 +242,7 @@ Adapted to the latest chatgpt model | 'Identity' change from bot options | 'Temp
 --- | --- | --- |
  | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image1.gif" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image2.gif" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image3.gif" height="400" width="200"/> |
 
-
+---
 
 <a name="Delete resources" />
 
