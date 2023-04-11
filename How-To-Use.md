@@ -7,7 +7,6 @@
 1. <a href="#Deploy app">Deploy app</a>
 1. <a href="#Post deploy">Post deploy</a>
 1. <a href="#Operation">Operation</a>
-1. <a href="#Operation">Operation</a>
 1. <a href="#Delete resources">Delete resources</a>
 
 
@@ -225,7 +224,6 @@ Additionally, to confirm the correct operation of Jepetobot, you can go to the A
 
 <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image25.png"/>
 
-
 There should be a group called "Jepetobot-log_group", and within said group, three log streams should be located as in the image:
 
 <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image26.png"/>
@@ -233,6 +231,7 @@ There should be a group called "Jepetobot-log_group", and within said group, thr
 Each log stream saves a series of records that monitor the application. This example can be seen in the following image:
 
 <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image27.png"/>
+
 
 
 <a name="Operation" />
