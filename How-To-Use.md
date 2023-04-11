@@ -4,7 +4,10 @@
 1. <a href="#Requisites">Requisites</a>
 1. <a href="#Github section">Github tuning</a>s
 1. <a href="#AWS section">AWS tuning</a>
-1. <a href="#Set up">Operation</a>
+1. <a href="#Deploy app">Operation</a>
+1. <a href="#Post deploy">Operation</a>
+
+
 
 <a name="Requisites" />
 
@@ -49,9 +52,18 @@ As the entire infrastructure is automated in the cloud, <ins>it is not necessary
 
 * Instructions for it are [HERE](https://platform.openai.com/docs/introduction/tokens).
 
+| :exclamation:  Although not recommended, this guide assumes that the AWS keys to be used are root user to avoid further complexity. If you are an advanced AWS user, you can use a user with more appropriate custom permissions for this task.  |
+|-----------------------------------------|
+
+
+| :zap:        All use of cloud and OpenAi api generate costs, use it at your own risk!   |
+|-----------------------------------------|
+
 
 
 <a name="Github section" />
+
+## Github steps
 
 First of all, once you are logged into Github, you must go to the [jepetobot repository](https://github.com/Alexvidalcor/jepetobot/) and click on the fork button as indicated in the following image:
 
@@ -138,7 +150,38 @@ As the last step in the github setup, you should copy the name of the s3 bucket 
 
 <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image16.png"/>
 
-With the s3 bucket name correctly set, Jepetobot can be deployed on the infrastructure that is already set up in the cloud. To do this, you have to go to the "Actions" section and locate "Deploy application":
+With the s3 bucket name correctly set, Jepetobot can be deployed on the infrastructure that is already set up in the cloud and you can continue to the next  AWS section.
+
+
+
+<a name="AWS section" />
+
+## AWS steps
+
+From this point on, as already mentioned in the requirements, both Telegram and OpenAi tokens must be established in AWS so that jepetobot can function properly.
+
+Therefore, you must go to the "Secret Manager" service within AWS and find something similar to this:
+
+<img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image21.png"/>
+
+Click there and locate "Retrieve Secret Value":
+
+<img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image22.png"/>
+
+Next, you must insert the tokens as shown in the following image and click on "save":
+
+<img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image23.png"/>
+
+ | :zap:        The "idUsersAllowed" section can be created as in the image at the moment, as a test.  |
+|-----------------------------------------|
+
+
+
+<a name="Deploy app" />
+
+## Deploy app
+
+Time to fully deploy Jepetobot. You have to go to the "Actions" section in your Jepetobot repository on Github, and locate "Deploy application":
 
 <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image17.png"/>
 
@@ -146,7 +189,25 @@ And click on "Run workflow" twice, the same as you did on previous steps:
 
 <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image18.png"/>
 
-From that moment, jepetobot will be deployed, but it will need to be configured as you will see in later steps.
+From that moment, Jepetobot will be deployed successfully:
 
 --- | --- |
  | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image19.png" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image20.png" height="400" width="200"/> | 
+
+ | :zap:        The deployment usually takes about 5 minutes to complete, if the execution of the "action" has been correct, everything should be fine. Thus, the "action" receives confirmation from AWS codedeploy to finish successfully.   |
+|-----------------------------------------|
+
+
+
+<a name="Post deploy" />
+
+## Post deploy
+
+To start Jepetobot in Telegram, you must find it in the Telegram search button by the name you assigned it when creating the Telegram token.
+
+Once located, when trying to talk to him, Jepetobot's response will be that it does not have permissions to respond to the user, and then it will display a number.
+
+That number is the telegram user id of the person Jepetobot is replying to and will need to be entered in "idUsersAllowed" as shown in the AWS secret manager steps above.
+
+ | :zap:        The reason for having this very restrictive policy by default is to keep OpenAI API costs under control.   |
+|-----------------------------------------|
