@@ -2,10 +2,13 @@
 ---
 
 1. <a href="#Requisites">Requisites</a>
-1. <a href="#Github section">Github tuning</a>s
-1. <a href="#AWS section">AWS tuning</a>
-1. <a href="#Deploy app">Operation</a>
-1. <a href="#Post deploy">Operation</a>
+1. <a href="#Github section">Github steps</a>
+1. <a href="#AWS section">AWS steps</a>
+1. <a href="#Deploy app">Deploy app</a>
+1. <a href="#Post deploy">Post deploy</a>
+1. <a href="#Operation">Operation</a>
+1. <a href="#Operation">Operation</a>
+1. <a href="#Delete resources">Delete resources</a>
 
 
 
@@ -42,6 +45,8 @@ As the entire infrastructure is automated in the cloud, <ins>it is not necessary
 * It is necessary to obtain a Access Key and a Secret Access Key from the AWS Management Console.
 
 * Instructions for it are [HERE](https://repost.aws/knowledge-center/create-access-key)
+
+
 <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-started4.png"/>
 
 * The main functionality of Jepetobot is based on the OpenAi api, therefore an account is needed there.
@@ -51,6 +56,7 @@ As the entire infrastructure is automated in the cloud, <ins>it is not necessary
 * It is necessary to obtain a token from the OpenAI API.
 
 * Instructions for it are [HERE](https://platform.openai.com/docs/introduction/tokens).
+
 
 | :exclamation:  Although not recommended, this guide assumes that the AWS keys to be used are root user to avoid further complexity. If you are an advanced AWS user, you can use a user with more appropriate custom permissions for this task.  |
 |-----------------------------------------|
@@ -146,11 +152,11 @@ And you should see a bucket with the name similar to the following:
 
 <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image15png"/>
 
-As the last step in the github setup, you should copy the name of the s3 bucket that you have in your AWS account and region, go back to the "Action Secrets" that were introduced at the beginning of the guide and insert the bucket name in "AWS_BUCKET_NAME":
+As the last step in the Github setup, you should copy the name of the s3 bucket that you have in your AWS account and region, go back to the "Action Secrets" that were introduced at the beginning of the guide and insert the bucket name in "AWS_BUCKET_NAME":
 
 <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image16.png"/>
 
-With the s3 bucket name correctly set, Jepetobot can be deployed on the infrastructure that is already set up in the cloud and you can continue to the next  AWS section.
+With the s3 bucket name correctly set, Jepetobot can be deployed on the infrastructure that is already set up in the cloud and you can continue to the next AWS section.
 
 
 
@@ -158,7 +164,7 @@ With the s3 bucket name correctly set, Jepetobot can be deployed on the infrastr
 
 ## AWS steps
 
-From this point on, as already mentioned in the requirements, both Telegram and OpenAi tokens must be established in AWS so that jepetobot can function properly.
+From this point on, as already mentioned in the requirements, both Telegram and OpenAi tokens must be established in AWS so that Jepetobot can function properly.
 
 Therefore, you must go to the "Secret Manager" service within AWS and find something similar to this:
 
@@ -194,7 +200,9 @@ From that moment, Jepetobot will be deployed successfully:
 --- | --- |
  | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image19.png" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image20.png" height="400" width="200"/> | 
 
- | :zap:        The deployment usually takes about 5 minutes to complete, if the execution of the "action" has been correct, everything should be fine. Thus, the "action" receives confirmation from AWS codedeploy to finish successfully.   |
+
+| :zap:        The deployment usually takes about 5 minutes to complete, if the execution of the "action" has been correct, everything should be fine. Thus, the "action" receives confirmation from AWS codedeploy to finish successfully.   |
+
 |-----------------------------------------|
 
 
@@ -211,3 +219,40 @@ That number is the telegram user id of the person Jepetobot is replying to and w
 
  | :zap:        The reason for having this very restrictive policy by default is to keep OpenAI API costs under control.   |
 |-----------------------------------------|
+
+
+Additionally, to confirm the correct operation of Jepetobot, you can go to the AWS cloudwatch service and search the "log group" section:
+
+<img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image25.png"/>
+
+
+There should be a group called "Jepetobot-log_group", and within said group, three log streams should be located as in the image:
+
+<img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image26.png"/>
+
+Each log stream saves a series of records that monitor the application. This example can be seen in the following image:
+
+<img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image27.png"/>
+
+
+<a name="Operation" />
+
+### Operation
+
+Adapted to the latest chatgpt model | 'Identity' change from bot options | 'Temperature' change from bot options
+--- | --- | --- |
+ | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image1.gif" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image2.gif" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image3.gif" height="400" width="200"/> |
+
+
+
+<a name="Delete resources" />
+
+## Delete Jepetobot
+
+If, once Jepetobot has been deployed on AWS, you want to remove it from your AWS account for any reason, it is as simple as going to the AWS cloudformation service and deleting all the stacks associated with jepetobot:
+
+<img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image24.png"/>
+
+
+
+
