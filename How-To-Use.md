@@ -265,7 +265,6 @@ Running | Success
 <br><br>
 
 | :zap:        The deployment usually takes about 5 minutes to complete, if the execution of the "action" has been correct, everything should be fine. Thus, the "action" receives confirmation from AWS codedeploy to finish successfully.   |
-
 |-----------------------------------------|
 
 <br>
@@ -284,7 +283,7 @@ Once located, when trying to talk to him, Jepetobot's response will be that it d
 
 That number is the telegram user id of the person Jepetobot is replying to and will need to be entered in "idUsersAllowed" as shown in the AWS secret manager steps above.
 
- | :zap:        The reason for having this very restrictive policy by default is to keep OpenAI API costs under control.   |
+| :zap:        The reason for having this very restrictive policy by default is to keep OpenAI API costs under control.   |
 |-----------------------------------------|
 
 
@@ -317,6 +316,7 @@ Each log stream saves a series of records that monitor the application. This exa
 ### Operation
 
 Adapted to the latest chatgpt model | 'Identity' change from bot options | 'Temperature' change from bot options
+
 --- | --- | --- |
  | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image1.gif" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image2.gif" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image3.gif" height="400" width="200"/> |
 
