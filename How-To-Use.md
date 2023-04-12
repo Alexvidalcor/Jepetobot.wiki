@@ -71,7 +71,11 @@ As the entire infrastructure is automated in the cloud, <ins>it is not necessary
 | :zap:        All use of cloud and OpenAi api generate costs, use it at your own risk!   |
 |-----------------------------------------|
 
+<br>
+
 ---
+
+<br>
 
 <a name="Github section" />
 
@@ -221,7 +225,11 @@ Next, you must insert the tokens as shown in the following image and click on "s
  | :zap:        The "idUsersAllowed" section can be created as in the image at the moment, as a test.  |
 |-----------------------------------------|
 
+<br>
+
 ---
+
+<br>
 
 <a name="Deploy app" />
 
@@ -251,7 +259,11 @@ Running | Success
 
 |-----------------------------------------|
 
+<br>
+
 ---
+
+<br>
 
 <a name="Post deploy" />
 
@@ -285,7 +297,11 @@ Each log stream saves a series of records that monitor the application. This exa
 <br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image27.png" height="340" width="1000"/>
 </kbd><br><br>
 
+<br>
+
 ---
+
+<br>
 
 <a name="Operation" />
 
@@ -295,7 +311,11 @@ Adapted to the latest chatgpt model | 'Identity' change from bot options | 'Temp
 --- | --- | --- |
  | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image1.gif" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image2.gif" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image3.gif" height="400" width="200"/> |
 
+<br>
+
 ---
+
+<br>
 
 <a name="Delete resources" />
 
