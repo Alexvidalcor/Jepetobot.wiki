@@ -227,10 +227,11 @@ Next, you must insert the tokens as shown in the following image and click on "s
 
 <kbd><br>
 <br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image23.png" height="260" width="900"/>
-</kbd><br><br>
+</kbd><br>
 
- | :zap:        The "idUsersAllowed" section can be created as in the image at the moment, as a test.  |
+<br>
 
+| :zap:        The "idUsersAllowed" section can be created as in the image at the moment, as a test.  |
 |-----------------------------------------|
 
 <br>
