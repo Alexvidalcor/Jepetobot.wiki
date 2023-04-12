@@ -17,17 +17,17 @@ The "Jepetobot" application does not require any type of installation for its im
 
 As the entire infrastructure is automated in the cloud, <ins>it is not necessary to install anything locally</ins>. You only need to have the following:
 
-<kbd><br>
-<img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-started1.png" height="100" width="200" />
-</kbd><br><br>
+<br><kbd>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-started1.png" height="100" width="200"/>
+</kbd><br>
 
 * The Github account is necessary to fork the code and to be able to execute the [deployment automations](https://github.com/Alexvidalcor/jepetobot/tree/master/.github/workflows)
 
 * To create an account on Github, go to the [official website](https://github.com/) and follow the steps described there.
 
-<kbd><br>
-<img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-started2.png" height="100" width="200"/>
-</kbd><br><br>
+<br><kbd>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-started2.png" height="100" width="200"/>
+</kbd><br>
 
 * Obviously, you need a Telegram account to deploy a bot on Telegram.
 
@@ -36,10 +36,10 @@ As the entire infrastructure is automated in the cloud, <ins>it is not necessary
 * It is necessary to obtain a token from the Telegram Bot API.
 
 * Instructions for it are [HERE](https://core.telegram.org/bots#how-do-i-create-a-bot).
-  
-<kbd><br>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-started3.png" height="80" width="200"/>
-</kbd><br><br>
+
+<br><kbd>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-started3.png" height="80" width="200"/><br><br>
+</kbd><br>
 
 * All the infrastructure of the application is deployed in AWS, therefore, an account is needed in said public cloud provider to be able to create the necessary resources.
 
@@ -49,10 +49,10 @@ As the entire infrastructure is automated in the cloud, <ins>it is not necessary
 
 * Instructions for it are [HERE](https://repost.aws/knowledge-center/create-access-key)
 
-<kbd><br>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-started4.png" height="60" width="200"/>
-</kbd><br><br>
-
+<br><kbd>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-started4.png" height="60" width="200"/><br><br>
+</kbd><br>
+ 
 * The main functionality of Jepetobot is based on the OpenAi api, therefore an account is needed there.
 
 * To create an OpenAi account, you can click [HERE](https://auth0.openai.com/u/signup/)
@@ -60,6 +60,8 @@ As the entire infrastructure is automated in the cloud, <ins>it is not necessary
 * It is necessary to obtain a token from the OpenAI API.
 
 * Instructions for it are [HERE](https://platform.openai.com/docs/introduction/tokens).
+
+<br>
 
 
 | :exclamation:  Although not recommended, this guide assumes that the AWS keys to be used are root user to avoid further complexity. If you are an advanced AWS user, you can use a user with more appropriate custom permissions for this task.  |
