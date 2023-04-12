@@ -260,9 +260,9 @@ From that moment, Jepetobot will be deployed successfully:
 
 Running | Success
 --- | --- |
- | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image19.png" height="100" width="400"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image20.png" height="350" width="800"/> | 
+ | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image19.png" height="100" width="500"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image20.png" height="350" width="800"/> | 
 
-<br><br>
+<br>
 
 | :zap:        The deployment usually takes about 5 minutes to complete, if the execution of the "action" has been correct, everything should be fine. Thus, the "action" receives confirmation from AWS codedeploy to finish successfully.   |
 |-----------------------------------------|
@@ -283,9 +283,12 @@ Once located, when trying to talk to him, Jepetobot's response will be that it d
 
 That number is the telegram user id of the person Jepetobot is replying to and will need to be entered in "idUsersAllowed" as shown in the AWS secret manager steps above.
 
+<br>
+
 | :zap:        The reason for having this very restrictive policy by default is to keep OpenAI API costs under control.   |
 |-----------------------------------------|
 
+<br>
 
 Additionally, to confirm the correct operation of Jepetobot, you can go to the AWS cloudwatch service and search the "log group" section:
 
