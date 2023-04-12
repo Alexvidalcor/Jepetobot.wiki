@@ -9,7 +9,11 @@
 1. <a href="#Operation">Operation</a>
 1. <a href="#Delete resources">Delete resources</a>
 
+<br>
+
 ---
+
+<br>
 
 <a name="Requisites" />
 
@@ -157,6 +161,7 @@ Running | Success
 --- | --- |
  | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image9.png" height="260" width="500"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image10.png" height="400" width="330"/> | 
 
+<br><br>
 
 When the execution has completed successfully, we can verify that the resources have been deployed correctly. In this way, you have to enter AWS and access the Cloudformation service:
 
@@ -254,6 +259,7 @@ Running | Success
 --- | --- |
  | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image19.png" height="100" width="400"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image20.png" height="350" width="800"/> | 
 
+<br><br>
 
 | :zap:        The deployment usually takes about 5 minutes to complete, if the execution of the "action" has been correct, everything should be fine. Thus, the "action" receives confirmation from AWS codedeploy to finish successfully.   |
 
