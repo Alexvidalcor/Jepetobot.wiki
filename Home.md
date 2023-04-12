@@ -2,7 +2,7 @@
   <p align="center">
     <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-logo2.jpg" width="300" />
   </p>
-<kbd>
+</kbd>
 
 ---
 
