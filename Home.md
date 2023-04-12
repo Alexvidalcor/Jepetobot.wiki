@@ -13,6 +13,8 @@
 1. <a href="#principles">What Design Principles Underlie Jepeto?</a>
 1. <a href="#how">How Does Jepeto Accomplish Its Goals?</a>
 
+---
+
 <br>
 
 <a name="what" />
