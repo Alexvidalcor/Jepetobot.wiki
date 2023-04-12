@@ -17,17 +17,17 @@ The "Jepetobot" application does not require any type of installation for its im
 
 As the entire infrastructure is automated in the cloud, <ins>it is not necessary to install anything locally</ins>. You only need to have the following:
 
-<kbd>
+<kbd><br>
 <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-started1.png" height="100" width="200" />
-</kbd>
+</kbd><br><br>
 
 * The Github account is necessary to fork the code and to be able to execute the [deployment automations](https://github.com/Alexvidalcor/jepetobot/tree/master/.github/workflows)
 
 * To create an account on Github, go to the [official website](https://github.com/) and follow the steps described there.
 
-<kbd>
+<kbd><br>
 <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-started2.png" height="100" width="200"/>
-</kbd>
+</kbd><br><br>
 
 * Obviously, you need a Telegram account to deploy a bot on Telegram.
 
@@ -37,9 +37,9 @@ As the entire infrastructure is automated in the cloud, <ins>it is not necessary
 
 * Instructions for it are [HERE](https://core.telegram.org/bots#how-do-i-create-a-bot).
   
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-started3.png" height="80" width="200"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-started3.png" height="80" width="200"/>
+</kbd><br><br>
 
 * All the infrastructure of the application is deployed in AWS, therefore, an account is needed in said public cloud provider to be able to create the necessary resources.
 
@@ -49,9 +49,9 @@ As the entire infrastructure is automated in the cloud, <ins>it is not necessary
 
 * Instructions for it are [HERE](https://repost.aws/knowledge-center/create-access-key)
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-started4.png" height="60" width="200"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-started4.png" height="60" width="200"/>
+</kbd><br><br>
 
 * The main functionality of Jepetobot is based on the OpenAi api, therefore an account is needed there.
 
@@ -77,23 +77,23 @@ As the entire infrastructure is automated in the cloud, <ins>it is not necessary
 
 First of all, once you are logged into Github, you must go to the [jepetobot repository](https://github.com/Alexvidalcor/jepetobot/) and click on the fork button as indicated in the following image:
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image1.png" height="70" width="500"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image1.png" height="70" width="500"/>
+</kbd><br><br>
 
 At that point, you will have a copy of the project in your Github account that you can customize.
 
 Once the Jepetobot project is located in your Github account, you must enter in settings:
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image2.png" height="140" width="300"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image2.png" height="140" width="300"/>
+</kbd><br><br>
 
 Next, you must go to "secrets and variables" and click on "Actions":
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image3.png" height="140" width="300"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image3.png" height="140" width="300"/>
+</kbd><br><br>
 
 Once there, you must click on "New repository secret" and add the following secrets:
 
@@ -119,33 +119,33 @@ Once there, you must click on "New repository secret" and add the following secr
 
 Finally it should be something like this:
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image4.png" height="500" width="200"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image4.png" height="500" width="200"/>
+</kbd><br><br>
 
 The next step within Github is to execute the "action" that will deploy all the infrastructure in the AWS cloud. Therefore, within the Github repository, you must click on "Actions":
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image5.png" height="60" width="700"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image5.png" height="60" width="700"/>
+</kbd><br><br>
 
 And then in "Deploy Resources":
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image6.png" height="300" width="260"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image6.png" height="300" width="260"/>
+</kbd><br><br>
 
 Finally, by clicking on "Run Workflow", the Jepetobot resources will be automatically deployed in the cloud:
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image7.png" height="300" width="300"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image7.png" height="300" width="300"/>
+</kbd><br><br>
 
 Thus, when clicking again on "Actions", it will be seen how a new execution has been generated:
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image8.png" height="260" width="1000"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image8.png" height="260" width="1000"/>
+</kbd><br><br>
 
 Running | Success
 --- | --- |
@@ -154,39 +154,39 @@ Running | Success
 
 When the execution has completed successfully, we can verify that the resources have been deployed correctly. In this way, you have to enter AWS and access the Cloudformation service:
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image11.png" height="230" width="1000"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image11.png" height="230" width="1000"/>
+</kbd><br><br>
 
 Click on "Stacks":
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image12.png" height="260" width="200"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image12.png" height="260" width="200"/>
+</kbd><br><br>
 
 And you should see something similar to the following:
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image13.png" height="330" width="500"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image13.png" height="330" width="500"/>
+</kbd><br><br>
 
 As an additional check, we will verify that the S3 bucket has been created correctly. Therefore, it will go to the S3 service in AWS:
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image14.png" height="240" width="1000"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image14.png" height="240" width="1000"/>
+</kbd><br><br>
 
 And you should see a bucket with the name similar to the following:
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image15.png" height="100" width="350"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image15.png" height="100" width="350"/>
+</kbd><br><br>
 
 As the last step in the Github setup, you should copy the name of the s3 bucket that you have in your AWS account and region, go back to the "Action Secrets" that were introduced at the beginning of the guide and insert the bucket name in "AWS_BUCKET_NAME":
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image16.png" height="80" width="400"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image16.png" height="80" width="400"/>
+</kbd><br><br>
 
 With the s3 bucket name correctly set, Jepetobot can be deployed on the infrastructure that is already set up in the cloud and you can continue to the next AWS section.
 
@@ -200,21 +200,21 @@ From this point on, as already mentioned in the requirements, both Telegram and 
 
 Therefore, you must go to the "Secret Manager" service within AWS and find something similar to this:
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image21.png" height="270" width="250"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image21.png" height="270" width="250"/>
+</kbd><br><br>
 
 Click there and locate "Retrieve Secret Value":
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image22.png" height="80" width="900"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image22.png" height="80" width="900"/>
+</kbd><br><br>
 
 Next, you must insert the tokens as shown in the following image and click on "save":
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image23.png" height="260" width="900"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image23.png" height="260" width="900"/>
+</kbd><br><br>
 
  | :zap:        The "idUsersAllowed" section can be created as in the image at the moment, as a test.  |
 |-----------------------------------------|
@@ -227,15 +227,15 @@ Next, you must insert the tokens as shown in the following image and click on "s
 
 Time to fully deploy Jepetobot. You have to go to the "Actions" section in your Jepetobot repository on Github, and locate "Deploy application":
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image17.png" height="270" width="250"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image17.png" height="270" width="250"/>
+</kbd><br><br>
 
 And click on "Run workflow" twice, the same as you did on previous steps:
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image18.png" height="280" width="500"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image18.png" height="280" width="500"/>
+</kbd><br><br>
 
 From that moment, Jepetobot will be deployed successfully:
 
@@ -267,21 +267,21 @@ That number is the telegram user id of the person Jepetobot is replying to and w
 
 Additionally, to confirm the correct operation of Jepetobot, you can go to the AWS cloudwatch service and search the "log group" section:
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image25.png" height="400" width="330"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image25.png" height="400" width="330"/>
+</kbd><br><br>
 
 There should be a group called "Jepetobot-log_group", and within said group, three log streams should be located as in the image:
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image26.png" height="300" width="400"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image26.png" height="300" width="400"/>
+</kbd><br><br>
 
 Each log stream saves a series of records that monitor the application. This example can be seen in the following image:
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image27.png" height="340" width="1000"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image27.png" height="340" width="1000"/>
+</kbd><br><br>
 
 ---
 
@@ -301,9 +301,9 @@ Adapted to the latest chatgpt model | 'Identity' change from bot options | 'Temp
 
 If, once Jepetobot has been deployed on AWS, you want to remove it from your AWS account for any reason, it is as simple as going to the AWS cloudformation service and deleting all the stacks associated with jepetobot:
 
-<kbd>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image24.png" height="400" width="900"/><br><br>
-</kbd>
+<kbd><br>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image24.png" height="400" width="900"/>
+</kbd><br><br>
 
 
 
