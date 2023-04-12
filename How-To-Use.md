@@ -323,6 +323,7 @@ Adapted to the latest chatgpt model | 'Identity' change from bot options | 'Temp
 --- | --- | --- |
  | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image1.gif" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image2.gif" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image3.gif" height="400" width="200"/> |
 
+<br>
 
 ---
 
