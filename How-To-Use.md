@@ -9,8 +9,6 @@
 1. <a href="#Operation">Operation</a>
 1. <a href="#Delete resources">Delete resources</a>
 
-<br>
-
 ---
 
 <br>
@@ -201,7 +199,11 @@ As the last step in the Github setup, you should copy the name of the s3 bucket 
 
 With the s3 bucket name correctly set, Jepetobot can be deployed on the infrastructure that is already set up in the cloud and you can continue to the next AWS section.
 
+<br>
+
 ---
+
+<br>
 
 <a name="AWS section" />
 
@@ -228,6 +230,7 @@ Next, you must insert the tokens as shown in the following image and click on "s
 </kbd><br><br>
 
  | :zap:        The "idUsersAllowed" section can be created as in the image at the moment, as a test.  |
+
 |-----------------------------------------|
 
 <br>
