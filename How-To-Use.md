@@ -4,7 +4,6 @@
 1. <a href="#Requisites">Requisites</a>
 1. <a href="#Github section">Github steps</a>
 1. <a href="#AWS section">AWS steps</a>
-1. <a href="#Deploy app">Deploy app</a>
 1. <a href="#Post deploy">Post deploy</a>
 1. <a href="#Operation">Operation</a>
 1. <a href="#Delete resources">Delete resources</a>
@@ -179,6 +178,9 @@ And you should see something similar to the following:
 
 With the infraestructure resources correctly set, Jepetobot can be deployed on the infrastructure that is already set up in the cloud and you can continue to the next AWS section.
 
+| :zap:        The deployment usually takes about 5 minutes to complete, if the execution of the "action" has been correct, everything should be fine. Thus, the "action" receives confirmation from AWS codedeploy to finish successfully.   |
+|-----------------------------------------|
+
 <br>
 
 ---
@@ -212,40 +214,6 @@ Next, you must insert the tokens as shown in the following image and click on "s
 <br>
 
 | :zap:        The "idUsersAllowed" section can be created as in the image at the moment, as a test.  |
-|-----------------------------------------|
-
-<br>
-
----
-
-<br>
-
-<a name="Deploy app" />
-
-## Deploy app
-
-Time to fully deploy Jepetobot. You have to go to the "Actions" section in your Jepetobot repository on Github, and locate "Deploy application":
-
-<kbd><br>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image17.png" height="270" width="250"/>
-</kbd><br><br>
-
-And click on "Run workflow" twice, the same as you did on previous steps:
-
-<kbd><br>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image18.png" height="280" width="500"/>
-</kbd><br><br>
-
-From that moment, Jepetobot will be deployed successfully:
-
-
-Running | Success
---- | --- |
- | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image19.png" height="100" width="500"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image20.png" height="350" width="800"/> | 
-
-<br>
-
-| :zap:        The deployment usually takes about 5 minutes to complete, if the execution of the "action" has been correct, everything should be fine. Thus, the "action" receives confirmation from AWS codedeploy to finish successfully.   |
 |-----------------------------------------|
 
 <br>
