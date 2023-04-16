@@ -111,8 +111,6 @@ Once there, you must click on "New repository secret" and add the following secr
 
 * **AWS_ACCOUNT**: It's a unique identifier assigned to an Amazon Web Services (AWS) account. It is a 12-digit number that is used to identify and authenticate the AWS account when accessing AWS services and resources.
 
-* **AWS_KEY (optional)**: Name of the ssh key linked to the ec2 instance that is automatically created. It can be any name (eg NONE)
-
 * **AWS_REGION**: AWS Region where the resources will be deployed. This section is important because not all regions have the same services or prices (eg eu-west-1)
 
 * **AWS_SECRET_ACCESS_KEY**: It's a long, secret string of characters that is used to authenticate and authorize access to AWS services and resources. Together with an access key ID, the secret key is used to sign requests made to AWS services, ensuring that only authorized users and applications can access the resources.
