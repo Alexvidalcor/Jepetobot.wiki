@@ -272,6 +272,10 @@ Each log stream saves a series of records that monitor the application. This exa
 
 ### Operation
 
+Below is a brief animated sample of the possibilities of Jepetobot:
+
+<br>
+
 Adapted to the latest chatgpt model | 'Identity' change from bot options | 'Temperature' change from bot options
 --- | --- | --- |
  | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image1.gif" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image2.gif" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image3.gif" height="400" width="200"/> |
@@ -279,6 +283,8 @@ Adapted to the latest chatgpt model | 'Identity' change from bot options | 'Temp
 <br>
 
 In case of having problems and not finding anything in the Cloudwatch logs, manually redeploy Jepetobot using the "Update_application" Github action as it was done in the Github steps of this guide with "Deploy_resources".
+
+<br>
 
 ---
 
