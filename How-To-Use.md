@@ -232,8 +232,12 @@ To start Jepetobot in Telegram, you must find it in the Telegram search button b
 
 Once located, when trying to talk to him, Jepetobot's response will be that it does not have permissions to respond to the user, and then it will display a number.
 
+<br>
+
 | :zap:        If jepetobot doesn't work, check the [[FAQ]]. An application redeployment may be required.  |
 |-----------------------------------------|
+
+<br>
 
 That number is the telegram user id of the person Jepetobot is replying to and will need to be entered in "idUsersAllowed" as shown in the AWS secret manager steps above.
 
@@ -267,6 +271,8 @@ Each log stream saves a series of records that monitor the application. This exa
 | :zap:        All use of cloud and OpenAi api generate costs, use it at your own risk!   |
 |-----------------------------------------|
 
+<br>
+
 ---
 
 <br>
@@ -285,7 +291,7 @@ Adapted to the latest chatgpt model | 'Identity' change from bot options | 'Temp
 
 <br>
 
-In case of having problems and not finding anything in the Cloudwatch logs, manually redeploy Jepetobot using the "Update_application" Github action as it was done in the Github steps of this guide with "Deploy_resources". Check the [[FAQ]] for more information.
+In case of having problems and not finding anything in the Cloudwatch logs, manually redeploy Jepetobot using the "Update_application" Github action as it was done in the Github steps of this guide with "Deploy_resources". Then, check the [[FAQ]] for more information.
 
 <br>
 
