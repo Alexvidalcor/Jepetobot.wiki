@@ -181,7 +181,7 @@ And you should see something similar to the following:
 <br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image13.png" height="330" width="500"/>
 </kbd><br><br>
 
-With the infraestructure resources correctly set, Jepetobot can be deployed on the infrastructure that is already set up in the cloud and you can continue to the next AWS section.
+With the infraestructure resources and the jepetobot code correctly set, Jepetobot is already deployed in the cloud and you can continue to the next AWS section.
 
 <br>
 
