@@ -261,6 +261,9 @@ Each log stream saves a series of records that monitor the application. This exa
 
 <br>
 
+| :zap:        All use of cloud and OpenAi api generate costs, use it at your own risk!   |
+|-----------------------------------------|
+
 ---
 
 <br>
@@ -274,6 +277,8 @@ Adapted to the latest chatgpt model | 'Identity' change from bot options | 'Temp
  | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image1.gif" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image2.gif" height="400" width="200"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Readme-image3.gif" height="400" width="200"/> |
 
 <br>
+
+In case of having problems and not finding anything in the Cloudwatch logs, manually redeploy Jepetobot using the "Update_application" Github action as it was done in the Github steps of this guide with "Deploy_resources".
 
 ---
 
