@@ -111,8 +111,6 @@ Once there, you must click on "New repository secret" and add the following secr
 
 * **AWS_ACCOUNT**: It's a unique identifier assigned to an Amazon Web Services (AWS) account. It is a 12-digit number that is used to identify and authenticate the AWS account when accessing AWS services and resources.
 
-* **AWS_BUCKET_NAME**: Name of the bucket where the jepetobot versions will be stored. This value is only useful for developers who want to experiment with jepeto and automatically update their code. (eg. NONE)
-
 * **AWS_KEY (optional)**: Name of the ssh key linked to the ec2 instance that is automatically created. It can be any name (eg NONE)
 
 * **AWS_REGION**: AWS Region where the resources will be deployed. This section is important because not all regions have the same services or prices (eg eu-west-1)
@@ -193,13 +191,8 @@ And you should see a bucket with the name similar to the following:
 <br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image15.png" height="100" width="350"/>
 </kbd><br><br>
 
-As the last step in the Github setup, you should copy the name of the s3 bucket that you have in your AWS account and region, go back to the "Action Secrets" that were introduced at the beginning of the guide and insert the bucket name in "AWS_BUCKET_NAME":
 
-<kbd><br>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image16.png" height="80" width="400"/>
-</kbd><br><br>
-
-With the s3 bucket name correctly set, Jepetobot can be deployed on the infrastructure that is already set up in the cloud and you can continue to the next AWS section.
+With the infraestructure resources correctly set, Jepetobot can be deployed on the infrastructure that is already set up in the cloud and you can continue to the next AWS section.
 
 <br>
 
