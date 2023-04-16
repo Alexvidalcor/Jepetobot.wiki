@@ -179,16 +179,10 @@ And you should see something similar to the following:
 <br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image13.png" height="330" width="500"/>
 </kbd><br><br>
 
-As an additional check, we will verify that the S3 bucket has been created correctly. Therefore, it will go to the S3 service in AWS:
+As an additional and optional check, we will verify that the S3 bucket has been created correctly. Therefore, it will go to the S3 service in AWS:
 
 <kbd><br>
 <br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image14.png" height="240" width="1000"/>
-</kbd><br><br>
-
-And you should see a bucket with the name similar to the following:
-
-<kbd><br>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image15.png" height="100" width="350"/>
 </kbd><br><br>
 
 
