@@ -114,9 +114,9 @@ Once there, you must click on "New repository secret" and add the following secr
 
 * **AWS_SECRET_ACCESS_KEY**: It's a long, secret string of characters that is used to authenticate and authorize access to AWS services and resources. Together with an access key ID, the secret key is used to sign requests made to AWS services, ensuring that only authorized users and applications can access the resources.
 
-* **AWS_SG (optional)**: If you want to use an existing aws Security group (A a type of virtual firewall that allows you to control network traffic entering and leaving your cloud resources), you must specify it here. By default an automatic Security group is created if you put "NONE" here. _(eg. NONE)_
+* **AWS_SG (optional, see example)**: If you want to use an existing aws Security group (A a type of virtual firewall that allows you to control network traffic entering and leaving your cloud resources), you must specify it here. By default an automatic Security group is created if you put "NONE" here. _(eg. NONE)_
 
-* **AWS_SG_PORTS (optional)**: If you specify the value "NONE" in AWS_SG, a Security Group will be created by default. So, the open ports for that Security Group will be set here _(eg. [80,443], brackets included)_
+* **AWS_SG_PORTS (optional, see example)**: If you specify the value "NONE" in AWS_SG, a Security Group will be created by default. So, the open ports for that Security Group will be set here _(eg. [80,443], brackets included)_
 
 * **AWS_TAG_NAME**: It's a label or metadata key-value pair that can be applied to AWS resources _(eg. jepeto)_
 
