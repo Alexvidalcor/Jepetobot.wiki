@@ -285,7 +285,7 @@ Adapted to the latest chatgpt model | 'Identity' change from bot options | 'Temp
 
 <br>
 
-In case of having problems and not finding anything in the Cloudwatch logs, manually redeploy Jepetobot using the "Update_application" Github action as it was done in the Github steps of this guide with "Deploy_resources".
+In case of having problems and not finding anything in the Cloudwatch logs, manually redeploy Jepetobot using the "Update_application" Github action as it was done in the Github steps of this guide with "Deploy_resources". Check the [[FAQ]] for more information.
 
 <br>
 
