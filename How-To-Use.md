@@ -158,6 +158,11 @@ Running | Success
 
 <br><br>
 
+| :zap:        The deployment usually takes about 10 minutes to complete, if the execution of the "action" has been correct (green tick), everything should be fine. Thus, the last "action" (update_application) receives confirmation from AWS codedeploy to finish successfully.   |
+|-----------------------------------------|
+
+<br><br>
+
 When the execution has completed successfully, we can verify that the resources have been deployed correctly. In this way, you have to enter AWS and access the Cloudformation service:
 
 <kbd><br>
@@ -177,9 +182,6 @@ And you should see something similar to the following:
 </kbd><br><br>
 
 With the infraestructure resources correctly set, Jepetobot can be deployed on the infrastructure that is already set up in the cloud and you can continue to the next AWS section.
-
-| :zap:        The deployment usually takes about 5 minutes to complete, if the execution of the "action" has been correct, everything should be fine. Thus, the "action" receives confirmation from AWS codedeploy to finish successfully.   |
-|-----------------------------------------|
 
 <br>
 
