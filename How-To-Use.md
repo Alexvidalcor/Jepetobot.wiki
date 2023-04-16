@@ -232,6 +232,9 @@ To start Jepetobot in Telegram, you must find it in the Telegram search button b
 
 Once located, when trying to talk to him, Jepetobot's response will be that it does not have permissions to respond to the user, and then it will display a number.
 
+| :zap:        If jepetobot doesn't work, check the [[FAQ]]. An application redeployment may be required.  |
+|-----------------------------------------|
+
 That number is the telegram user id of the person Jepetobot is replying to and will need to be entered in "idUsersAllowed" as shown in the AWS secret manager steps above.
 
 <br>
