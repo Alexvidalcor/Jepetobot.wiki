@@ -179,13 +179,6 @@ And you should see something similar to the following:
 <br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image13.png" height="330" width="500"/>
 </kbd><br><br>
 
-As an additional and optional check, we will verify that the S3 bucket has been created correctly. Therefore, it will go to the S3 service in AWS:
-
-<kbd><br>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image14.png" height="240" width="1000"/>
-</kbd><br><br>
-
-
 With the infraestructure resources correctly set, Jepetobot can be deployed on the infrastructure that is already set up in the cloud and you can continue to the next AWS section.
 
 <br>
