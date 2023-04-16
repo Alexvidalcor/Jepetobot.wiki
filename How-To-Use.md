@@ -270,7 +270,7 @@ Each log stream saves a series of records that monitor the application. This exa
 
 <a name="Operation" />
 
-### Operation
+## Operation
 
 Below is a brief animated sample of the possibilities of Jepetobot:
 
