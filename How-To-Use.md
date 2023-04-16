@@ -154,11 +154,11 @@ Thus, when clicking again on "Actions", it will be seen how a new execution has 
 
 Running | Success
 --- | --- |
- | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image9.png" height="260" width="500"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image10.png" height="400" width="330"/> | 
+ | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image9.png" height="300" width="400"/> | <img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image10.png" height="400" width="330"/> | 
 
 <br><br>
 
-| :zap:        The deployment usually takes about 10 minutes to complete, if the execution of the "action" has been correct (green tick), everything should be fine. Thus, the last "action" (update_application) receives confirmation from AWS codedeploy to finish successfully.   |
+| :zap:        The deployment usually takes about 10 minutes to complete, if the execution of the "action" has been correct (green tick), everything should be fine.   |
 |-----------------------------------------|
 
 <br><br>
