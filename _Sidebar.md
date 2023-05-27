@@ -1,6 +1,6 @@
 * [Home](https://github.com/Alexvidalcor/jepetobot/wiki)
-* [How it Works](https://github.com/Alexvidalcor/jepetobot/wiki/How-it-Works)
-* [How To Use](https://github.com/Alexvidalcor/jepetobot/wiki/How-To-Use)
+* [How it works](https://github.com/Alexvidalcor/jepetobot/wiki/How-it-Works)
+* [How to use](https://github.com/Alexvidalcor/jepetobot/wiki/How-To-Use)
 * [Libraries](https://github.com/Alexvidalcor/jepetobot/wiki/Libraries)
 * [End-to-End Examples](https://github.com/Alexvidalcor/jepetobot/wiki/End-to-End-Examples)
 * [FAQ](https://github.com/Alexvidalcor/jepetobot/wiki/FAQ)
