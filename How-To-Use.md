@@ -290,7 +290,7 @@ Adapted to the latest chatgpt model | 'Identity' change from bot options | 'Temp
 
 <br>
 
-In case of having problems and not finding anything in the Cloudwatch logs, manually redeploy Jepetobot using the "Update_application" Github action as it was done in the Github steps of this guide with "Deploy_resources". Then, check the [[FAQ]] for more information.
+In case of having problems and not finding anything in the Cloudwatch logs, manually redeploy Jepetobot using the "update_application" Github action workflow as it was done in the Github steps of this guide with "deploy_resources" workflow. Then, check the [[FAQ]] for more information.
 
 <br>
 
@@ -302,7 +302,7 @@ In case of having problems and not finding anything in the Cloudwatch logs, manu
 
 ## Delete Jepetobot
 
-If, once Jepetobot has been deployed on AWS, you want to remove it from your AWS account for any reason, it's as simple as running the Github actions workflow called "delete_resources.yaml". This process is described in the following images.
+If, once Jepetobot has been deployed on AWS, you want to remove it from your AWS account for any reason, it's as simple as running the Github actions workflow called "delete_resources". This process is described in the following image:
 
 <kbd><br>
 <br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image24.png" height="400" width="600"/>
