@@ -117,7 +117,7 @@ _(eg. NONE)_
 It's a unique identifier assigned to an Amazon Web Services (AWS) account. It is a 12-digit number that is used to identify and authenticate the AWS account when accessing AWS services and resources.
 
 * **AWS_REGION**: 
-AWS Region where the resources will be deployed. This section is important because not all regions have the same services or prices 
+AWS Region where the resources will be deployed. This section is important because not all regions have the same services or prices.
 _(eg. eu-west-1)_
 
 * **AWS_SECRET_KEY**: 
@@ -194,7 +194,7 @@ Running | Success
 
 <br><br>
 
-When the execution has completed successfully, we can verify that the resources have been deployed correctly. In this way, you have to enter AWS and access the Cloudformation service:
+**OPTIONAL STEP:** When the execution has completed successfully, we can verify that the resources have been deployed correctly. In this way, you have to enter AWS and access the Cloudformation service:
 
 <kbd><br>
 <br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image11.png" height="230" width="1000"/>
@@ -220,40 +220,7 @@ With the infraestructure resources and the jepetobot code correctly set, Jepetob
 
 <br>
 
-<a name="AWS section" />
 
-## AWS steps
-
-From this point on, as already mentioned in the requirements, both Telegram and OpenAi tokens must be established in AWS so that Jepetobot can function properly.
-
-Therefore, you must go to the "Secret Manager" service within AWS and find something similar to this:
-
-<kbd><br>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image21.png" height="270" width="250"/>
-</kbd><br><br>
-
-Click there and locate "Retrieve Secret Value":
-
-<kbd><br>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image22.png" height="80" width="900"/>
-</kbd><br><br>
-
-Next, you must insert the tokens as shown in the following image and click on "save":
-
-<kbd><br>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image23.png" height="260" width="900"/>
-</kbd><br>
-
-<br>
-
-| :zap:        The "idUsersAllowed" section can be created as in the image at the moment, as a test.  |
-|-----------------------------------------|
-
-<br>
-
----
-
-<br>
 
 <a name="Post deploy" />
 
@@ -261,7 +228,7 @@ Next, you must insert the tokens as shown in the following image and click on "s
 
 To start Jepetobot in Telegram, you must find it in the Telegram search button by the name you assigned it when creating the Telegram token.
 
-Once located, when trying to talk to him, Jepetobot's response will be that it does not have permissions to respond to the user, and then it will display a number.
+Once located, when trying to talk to him, Jepetobot's response will be that it does not have permissions to respond to the user, and then it will display a number. This happens in case the correct Telegram ids have not been entered in the Github Actions secrets.
 
 <br>
 
@@ -270,7 +237,7 @@ Once located, when trying to talk to him, Jepetobot's response will be that it d
 
 <br>
 
-That number is the telegram user id of the person Jepetobot is replying to and will need to be entered in "idUsersAllowed" as shown in the AWS secret manager steps above.
+That number is the telegram user id of the person Jepetobot is replying to and will need to be entered in "SECRET_USERS". In this way, once the Telegram ids that need to be entered have been detected, the steps described above must be repeated. This time the secret of "SECRET_ADMINS" and "SECRET_USERS" should have the correct Telegram ids. 
 
 <br>
 
@@ -279,7 +246,7 @@ That number is the telegram user id of the person Jepetobot is replying to and w
 
 <br>
 
-Additionally, to confirm the correct operation of Jepetobot, you can go to the AWS cloudwatch service and search the "log group" section:
+Additionally, to confirm the correct operation of Jepetobot, you can go to the AWS Cloudwatch service and search the "log group" section:
 
 <kbd><br>
 <br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image25.png" height="400" width="330"/>
@@ -334,7 +301,7 @@ In case of having problems and not finding anything in the Cloudwatch logs, manu
 
 ## Delete Jepetobot
 
-If, once Jepetobot has been deployed on AWS, you want to remove it from your AWS account for any reason, it is as simple as going to the AWS cloudformation service and deleting all the stacks associated with jepetobot:
+If, once Jepetobot has been deployed on AWS, you want to remove it from your AWS account for any reason, it's as simple as running the Github actions workflow called "delete_resources.yaml". This process is described in the following images.
 
 <kbd><br>
 <br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image24.png" height="400" width="900"/>
