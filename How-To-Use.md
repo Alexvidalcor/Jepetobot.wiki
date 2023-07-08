@@ -132,6 +132,8 @@ Once there, you must click on "New repository secret" and add the following secr
 
 * **SECRET_USERS**: Here you must enter the id of the telegram users who will have a normal role in Jepetobot. _(eg. [123456789, 987654321], brackets included)_
 
+<br>
+
 Finally it should be something like this:
 
 <kbd><br>
