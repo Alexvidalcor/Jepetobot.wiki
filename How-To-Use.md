@@ -156,7 +156,7 @@ _(eg. [123456789, 987654321], brackets included)_
 Finally it should be something like this:
 
 <kbd><br>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image4.png" height="600" width="200"/>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image4.png" height="700" width="200"/>
 </kbd><br><br>
 
 The next step within Github is to execute the "action" that will deploy all the infrastructure in the AWS cloud. Therefore, within the Github repository, you must click on "Actions":
