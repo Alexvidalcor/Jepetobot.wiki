@@ -108,19 +108,29 @@ Once there, you must click on "New repository secret" and add the following secr
 
 * **AWS_ACCESS_KEY_ID**: It's a set of credentials that allow you to programmatically access AWS services and resources. Instructions for get it are [HERE](https://platform.openai.com/docs/introduction/tokens).
 
+* **AWS_KEY (optional, see example)**: If you want to use a private key (.pem file) to access the ec2 instance created, you must specify the name of said private key here _(eg. NONE)_
+
 * **AWS_ACCOUNT**: It's a unique identifier assigned to an Amazon Web Services (AWS) account. It is a 12-digit number that is used to identify and authenticate the AWS account when accessing AWS services and resources.
 
 * **AWS_REGION**: AWS Region where the resources will be deployed. This section is important because not all regions have the same services or prices _(eg. eu-west-1)_
 
-* **AWS_SECRET_ACCESS_KEY**: It's a long, secret string of characters that is used to authenticate and authorize access to AWS services and resources. Together with an access key ID, the secret key is used to sign requests made to AWS services, ensuring that only authorized users and applications can access the resources.
+* **AWS_SECRET_KEY**: It's a long, secret string of characters that is used to authenticate and authorize access to AWS services and resources. Together with an access key ID, the secret key is used to sign requests made to AWS services, ensuring that only authorized users and applications can access the resources.
 
-* **AWS_SG (optional, see example)**: If you want to use an existing aws Security group (A a type of virtual firewall that allows you to control network traffic entering and leaving your cloud resources), you must specify it here. By default an automatic Security group is created if you put "NONE" here. _(eg. NONE)_
+* **AWS_SG (optional, see example)**: If you want to use an existing AWS Security group (A a type of virtual firewall that allows you to control network traffic entering and leaving your cloud resources), you must specify it here. By default an automatic Security group is created if you put "NONE" here. _(eg. NONE)_
 
 * **AWS_SG_PORTS (optional, see example)**: If you specify the value "NONE" in AWS_SG, a Security Group will be created by default. So, the open ports for that Security Group will be set here _(eg. [80,443], brackets included)_
 
 * **AWS_TAG_NAME**: It's a label or metadata key-value pair that can be applied to AWS resources _(eg. jepeto)_
 
 * **AWS_VPC_ID**: By default when creating the AWS account, AWS creates a default vpc per region, whose id can be used to insert here. Any valid vpc id can be used. Automatic VPC creation is not done yet.
+
+* **SECRET_ADMINS**: Here you must enter the id of the telegram users who will have an administrator role in Jepetobot. _(eg. [123456789], brackets included)_
+
+* **SECRET_OPENAI**: The OpenAI token mentioned in previous sections must be entered in this field.
+
+* **SECRET_TELEGRAM**: The Telegram bot token mentioned in previous sections must be entered in this field.
+
+* **SECRET_USERS**: Here you must enter the id of the telegram users who will have a normal role in Jepetobot. _(eg. [123456789, 987654321], brackets included)_
 
 Finally it should be something like this:
 
