@@ -106,49 +106,50 @@ Next, you must go to "secrets and variables" and click on "Actions":
 
 Once there, you must click on "New repository secret" and add the following secrets:
 
-* **AWS_ACCESS_KEY_ID**: 
+* **AWS_ACCESS_KEY_ID**: <br>
 It's a set of credentials that allow you to programmatically access AWS services and resources. Instructions for get it are [HERE](https://platform.openai.com/docs/introduction/tokens).
 
-* **AWS_KEY (optional, see example)**: 
-If you want to use a private key (.pem file) to access the ec2 instance created, you must specify the name of said private key here 
+* **AWS_KEY (optional, see example)**:<br>
+If you want to use a private key (.pem file) to access the ec2 instance created, you must specify the name of said private key here.<br>
+_(eg. NONE)_<br>
+
+* **AWS_ACCOUNT**:<br>
+It's a unique identifier assigned to an Amazon Web Services (AWS) account. It is a 12-digit number that is used to identify and authenticate the AWS account when accessing AWS services and resources.<br>
+
+* **AWS_REGION**:<br> 
+AWS Region where the resources will be deployed. This section is important because not all regions have the same services or prices.<br>
+_(eg. eu-west-1)_<br>
+
+* **AWS_SECRET_KEY**:<br>
+It's a long, secret string of characters that is used to authenticate and authorize access to AWS services and resources. Together with an access key ID, the secret key is used to sign requests made to AWS services, ensuring that only authorized users and applications can access the resources.<br>
+
+* **AWS_SG (optional, see example)**:<br>
+If you want to use an existing AWS Security group (A a type of virtual firewall that allows you to control network traffic entering and leaving your cloud resources), you must specify it here. By default an automatic Security group is created if you put "NONE" here.<br>
 _(eg. NONE)_
 
-* **AWS_ACCOUNT**: 
-It's a unique identifier assigned to an Amazon Web Services (AWS) account. It is a 12-digit number that is used to identify and authenticate the AWS account when accessing AWS services and resources.
+* **AWS_SG_PORTS (optional, see example)**:<br>
+If you specify the value "NONE" in AWS_SG, a Security Group will be created by default. So, the open ports for that Security Group will be set here.<br>
+_(eg. [80,443], brackets included)_<br>
 
-* **AWS_REGION**: 
-AWS Region where the resources will be deployed. This section is important because not all regions have the same services or prices.
-_(eg. eu-west-1)_
-
-* **AWS_SECRET_KEY**: 
-It's a long, secret string of characters that is used to authenticate and authorize access to AWS services and resources. Together with an access key ID, the secret key is used to sign requests made to AWS services, ensuring that only authorized users and applications can access the resources.
-
-* **AWS_SG (optional, see example)**: 
-If you want to use an existing AWS Security group (A a type of virtual firewall that allows you to control network traffic entering and leaving your cloud resources), you must specify it here. By default an automatic Security group is created if you put "NONE" here. 
-_(eg. NONE)_
-
-* **AWS_SG_PORTS (optional, see example)**: 
-If you specify the value "NONE" in AWS_SG, a Security Group will be created by default. So, the open ports for that Security Group will be set here _(eg. [80,443], brackets included)_
-
-* **AWS_TAG_NAME**: 
-It's a label or metadata key-value pair that can be applied to AWS resources. 
+* **AWS_TAG_NAME**:<br>
+It's a label or metadata key-value pair that can be applied to AWS resources.<br>
 _(eg. jepeto)_
 
-* **AWS_VPC_ID**: 
+* **AWS_VPC_ID**:<br>
 By default when creating the AWS account, AWS creates a default vpc per region, whose id can be used to insert here. Any valid vpc id can be used. Automatic VPC creation is not done yet.
 
-* **SECRET_ADMINS**: 
-Here you must enter the id of the telegram users who will have an administrator role in Jepetobot. 
-_(eg. [123456789], brackets included)_
+* **SECRET_ADMINS**:<br>
+Here you must enter the id of the telegram users who will have an administrator role in Jepetobot.<br>
+_(eg. [123456789], brackets included)_<br>
 
-* **SECRET_OPENAI**: 
+* **SECRET_OPENAI**:<br>
 The OpenAI token mentioned in previous sections must be entered in this field.
 
-* **SECRET_TELEGRAM**: 
+* **SECRET_TELEGRAM**:<br>
 The Telegram bot token mentioned in previous sections must be entered in this field.
 
-* **SECRET_USERS**: 
-Here you must enter the id of the telegram users who will have a normal role in Jepetobot. 
+* **SECRET_USERS**:<br>
+Here you must enter the id of the telegram users who will have a normal role in Jepetobot.<br>
 _(eg. [123456789, 987654321], brackets included)_
 
 <br>
@@ -156,19 +157,19 @@ _(eg. [123456789, 987654321], brackets included)_
 Finally it should be something like this:
 
 <kbd><br>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image4.png" height="700" width="200"/>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image4.png" height="750" width="200"/>
 </kbd><br><br>
 
 The next step within Github is to execute the "action" that will deploy all the infrastructure in the AWS cloud. Therefore, within the Github repository, you must click on "Actions":
 
 <kbd><br>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image5.png" height="60" width="700"/>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image5.png" height="90" width="800"/>
 </kbd><br><br>
 
 And then in "Deploy Resources":
 
 <kbd><br>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image6.png" height="300" width="260"/>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image6.png" height="300" width="320"/>
 </kbd><br><br>
 
 Finally, by clicking on "Run Workflow", the Jepetobot resources will be automatically deployed in the cloud:
@@ -304,7 +305,7 @@ In case of having problems and not finding anything in the Cloudwatch logs, manu
 If, once Jepetobot has been deployed on AWS, you want to remove it from your AWS account for any reason, it's as simple as running the Github actions workflow called "delete_resources.yaml". This process is described in the following images.
 
 <kbd><br>
-<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image24.png" height="400" width="900"/>
+<br><img src="https://raw.githubusercontent.com/Alexvidalcor/jepetobot/master/src/images/Wiki-image24.png" height="400" width="600"/>
 </kbd><br><br>
 
 
