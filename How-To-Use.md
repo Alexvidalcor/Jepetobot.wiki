@@ -152,6 +152,10 @@ The Telegram bot token mentioned in previous sections must be entered in this fi
 Here you must enter the id of the telegram users who will have a normal role in Jepetobot.<br>
 _(eg. [123456789, 987654321], brackets included)_
 
+* **TZ**:<br>
+You must specify the timezone for the EC2 instance that will host Jepetobot.<br>
+_(eg. America/New_York)_
+
 <br>
 
 Finally it should be something like this:
